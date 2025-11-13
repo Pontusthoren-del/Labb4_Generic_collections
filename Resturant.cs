@@ -53,9 +53,15 @@ namespace Labb4_Generic_collections
                 Order handleOrder = _orders.Dequeue();
                 //Beräknar tiden från skapande till hantering.
                 handleOrder.MarkHandled();
-                Console.WriteLine($"Beställningen #{handleOrder.OrderId} hanteras nu.");
+                Console.WriteLine($"Beställningen #{handleOrder.OrderId} hanteras nu.\n");
+                Console.ForegroundColor = ConsoleColor.Cyan;
+                Console.WriteLine(new string('-', 30));
+                Console.ResetColor();
                 handleOrder.PrintOrder();
-                Console.WriteLine($"Tid sedan beställning: {handleOrder.HandledDuration?.TotalSeconds:F1} sekunder...");
+                Console.WriteLine($"\nTid sedan beställning: {handleOrder.HandledDuration?.TotalSeconds:F1} sekunder...");
+                Console.ForegroundColor = ConsoleColor.Cyan;
+                Console.WriteLine(new string('-', 30));
+                Console.ResetColor();
             }
             else
             {

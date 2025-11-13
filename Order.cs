@@ -57,12 +57,13 @@ namespace Labb4_Generic_collections
         //En hjälpmetod för att skriva ut en order.
         public void PrintOrder()
         {
-            Console.WriteLine($"Order #{_orderId} (Bord {_tableNumber}) - Skapad: {_createdTime:HH:mm:ss}");
+            Console.WriteLine($"Order #{_orderId} - Skapad: {_createdTime:HH:mm:ss}");
             foreach (var item in _orderItems)
             {
                 Console.WriteLine($" - {item.Name} ({item.Price:C})");
             }
-            Console.WriteLine($"Totalt: {GetTotal():C}");
+            Console.WriteLine($"Totalt: {GetTotal():C}" +
+                $"\nTill bord nummer {_tableNumber}");
             if (_handledTime != null)
             {
                 Console.WriteLine($"Tid från beställning till hantering: {_handledTime?.TotalSeconds:F1} sekunder...");
@@ -74,11 +75,6 @@ namespace Labb4_Generic_collections
         public void MarkHandled()
         {
             _handledTime = DateTime.Now - _createdTime;
-        }
-        //Retunerar en kort beskrivning av beställningen. :C ändrar till rätt valutaformat.
-        public override string ToString()
-        {
-            return $"Order #{_orderId} (Bord {_tableNumber}) - {GetTotal():C}";
         }
     }
 }
