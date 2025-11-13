@@ -15,12 +15,26 @@ namespace Labb4_Generic_collections
         private int _tableNumber;
         private DateTime _createdTime;
         private TimeSpan? _handledTime;
-        public int OrderId => _orderId;
-        public int TableNumber => _tableNumber;
-        public List<MenuItem> OrderItems => _orderItems;
-        public DateTime CreatedTime => _createdTime;
-        public TimeSpan? HandledDuration => _handledTime;
-
+        public int OrderId
+        {
+            get { return _orderId; }
+        }
+        public int TableNumber
+        {
+            get { return _tableNumber; }
+        }
+        public List<MenuItem> OrderItems
+        {
+            get { return _orderItems; }
+        }
+        public DateTime CreatedTime
+        {
+            get { return _createdTime; }
+        }
+        public TimeSpan? HandledDuration
+        {
+            get { return _handledTime; }
+        }
         public Order(List<MenuItem> orderItems, int tableNumber)
         {
             _orderId = orderIdCounter;

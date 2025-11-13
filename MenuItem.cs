@@ -20,7 +20,7 @@ namespace Labb4_Generic_collections
         //Retunerar en sträng med rättens namn och pris i valutaformat.
         public override string ToString()
         {
-            return $"{Name} - {Price:C}";
+            return $"{Id} - {Name} - {Price:C}";
         }
     }
 }
