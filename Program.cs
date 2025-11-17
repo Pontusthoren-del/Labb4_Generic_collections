@@ -75,7 +75,7 @@
             resturant.ShowOrderCount();
             Console.ReadKey();
 
-            string text = "THE SHOW IS OVER!!!";
+            string text = "HORSE HORSE HORSE HÄST HÄST HÄST HORSE HORSE HORSE";
             ConsoleColor[] colors = { ConsoleColor.Red, ConsoleColor.Yellow, ConsoleColor.Green, ConsoleColor.Cyan, ConsoleColor.Magenta };
             Random rnd = new Random();
             for (int i = 0; i < 20; i++)
