@@ -87,9 +87,6 @@ namespace Labb4_Generic_collections
         //Skriver ut beställningen som är näst i kö.
         public void ShowNextOrder()
         {
-            Console.ForegroundColor = ConsoleColor.DarkYellow;
-            Console.WriteLine("\t===NÄSTA BESTÄLLNING===");
-            Console.ResetColor();
             if (_orders.Count == 0)
             {
                 Console.WriteLine("Inga beställningar väntar.");
